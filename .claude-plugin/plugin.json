@@ -3,8 +3,6 @@
   "version": "0.2.9",
   "description": "RunAPI GPT Image skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/gpt-image/SKILL.md"
-    }
+    "./skills/gpt-image"
   ]
 }
